@@ -1,0 +1,234 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f9f6f2;
+  color: #0a0a0a;
+  line-height: 1.6;
+}
+
+/*HEADER*/
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(90deg, #133a54, #073d6d);
+  padding: 20px 40px;
+  box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.3);
+}
+
+.logo {
+  width: 100px;
+  height: 100px;
+  border-radius: 15px;
+  background-color: #f1e9df;
+  padding: 5px;
+}
+
+.h1 {
+  color: #000;
+  font-size: 28px;
+  margin-left: 10px;
+  font-weight: 600;
+}
+
+.nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav ul li a {
+  text-decoration: none;
+  color: #000;
+  font-weight: bold;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.nav ul li a:hover,
+.pag-activa {
+  color: #ad7f39;
+  background-color: #fff;
+  border-radius: 8px;
+  padding: 6px 12px;
+}
+
+
+/*CUERPO*/
+.container {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.titulo {
+  font-size: 42px;
+  color: #004a9f;
+  font-weight: 700;
+  text-align: center;
+}
+
+.parafos {
+  font-size: 16px;
+  color: #333;
+  margin-top: 10px;
+  text-align: center;
+}
+
+.panel {
+  background-color: #ffffff;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
+  margin: 30px auto;
+  text-align: center;
+  border-left: 6px solid #004a9f;
+}
+
+input {
+  width: 80%;
+  padding: 10px;
+  border: 2px solid #004a9f;
+  border-radius: 8px;
+  text-align: center;
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+
+.botones button {
+  margin: 5px;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  background-color: #004a9f;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.botones button:hover {
+  background-color: #c27006;
+  color: #fff;
+}
+
+/*CONTENEDOR Y BLOQUES DE PILA*/
+.visual {
+  text-align: center;
+  margin-top: 30px;
+}
+
+#pilaVisual {
+  display: flex;
+  flex-direction: column-reverse;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 320px;
+  width: 220px;
+  margin: 30px auto;
+  border: 4px solid #1a4b8b;
+  border-radius: 15px;
+  background: linear-gradient(180deg, #f8fbff 0%, #e5f0ff 100%);
+  box-shadow: 0 0 15px rgba(26, 75, 139, 0.3);
+  position: relative;
+}
+
+.item {
+  width: 150px;
+  height: 45px;
+  background: linear-gradient(90deg, #007bff, #0056b3);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 6px 0;
+  border-radius: 10px;
+  font-weight: bold;
+  position: relative;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.25);
+  transform-origin: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tope {
+  position: absolute;
+  top: -28px;
+  right: 12px;
+  background: #ffcc00;
+  color: #000;
+  padding: 3px 8px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: bold;
+  box-shadow: 0 0 6px #ffcc00;
+  animation: pulseTope 1.5s infinite ease-in-out;
+}
+
+#contador {
+  margin-top: 20px;
+  font-weight: bold;
+  color: #004a9f;
+}
+
+
+/*ANIMACIONES*/
+@keyframes pushAnim {
+  0% { transform: scale(0.5) translateY(50px); opacity: 0; }
+  60% { transform: scale(1.1) translateY(-10px); opacity: 1; }
+  100% { transform: scale(1) translateY(0); }
+}
+.animarPush {
+  animation: pushAnim 0.6s ease-out;
+}
+
+
+@keyframes popAnim {
+  0% { transform: translateY(0) scale(1); opacity: 1; }
+  30% { transform: translateY(-25px) scale(1.1); opacity: 0.8; }
+  100% { transform: translateY(-80px) scale(0.7); opacity: 0; }
+}
+.animarPop {
+  animation: popAnim 0.6s cubic-bezier(0.55, 0, 0.55, 0.2) forwards;
+}
+
+
+@keyframes peekPulse {
+  0% { box-shadow: 0 0 5px #00ff88; background: linear-gradient(90deg, #00c851, #009e4f); }
+  50% { box-shadow: 0 0 20px #00ff88; background: linear-gradient(90deg, #00e06d, #00c851); }
+  100% { box-shadow: 0 0 5px #00ff88; background: linear-gradient(90deg, #00c851, #009e4f); }
+}
+.resaltadoPeek {
+  animation: peekPulse 1.2s ease-in-out;
+}
+
+
+@keyframes pulseTope {
+  0%, 100% { box-shadow: 0 0 6px #ffcc00; transform: scale(1); }
+  50% { box-shadow: 0 0 14px #ffe97a; transform: scale(1.05); }
+}
+
+
+/*FOOTER*/
+
+.section_footer {
+  background: linear-gradient(90deg, #133a54, #073d6d);
+  color: #fff;
+  text-align: center;
+  padding: 30px 20px;
+  margin-top: 60px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.footer_logos img {
+  height: 60px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+}

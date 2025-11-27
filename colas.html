@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Simulador de Colas</title>
+  <link rel="stylesheet" href="Estilos/pilas.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="Estilos/colas.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <header>
+    <div class="header">
+      <div>
+        <img class="logo" src="imagenes/xkjo5vo1n6m6mmipu0i5.avif" alt="Logo UTNAY">
+        <h3 class="h1">Simulador Interactivo de Colas</h3>
+      </div>
+
+      <nav class="nav ul">
+        <ul>
+          <li><a href="conceptos.html">Teoría</a></li>
+          <li><a href="index.html">Pilas</a></li>
+          <li><a href="colas.html" class="pag-activa">Colas</a></li>
+          <li><a href="listas.html" >Listas</a></li>
+          <li><a href="arboles.html" >Árboles</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1 class="titulo">Simulación de una Cola (Queue)</h1>
+      <p class="parafos">
+        En esta simulación podrás observar cómo funciona una <strong>Cola</strong>, una estructura de datos FIFO 
+        (primero en entrar, primero en salir). Puedes agregar elementos al <strong>Final</strong> (Enqueue), 
+        eliminar desde el <strong>Frente</strong> (Dequeue) o visualizar el elemento en el Frente.
+      </p>
+      <hr>
+    </section>
+
+    <section class="panel">
+      <input type="text" id="valor" placeholder="Ingresa un valor...">
+      <div class="botones">
+        <button onclick="enqueueElemento()">Enqueue (Añadir)</button>
+        <button onclick="dequeueElemento()">Dequeue (Eliminar)</button>
+        <button onclick="peekElemento()">Peek (Ver Frente)</button>
+      </div>
+    </section>
+
+    <section class="visual">
+      <h2 class="h3">Visualización de la Cola:</h2>
+      <div id="pilaVisual"></div>
+      <p id="contador">Elementos actuales: 0</p>
+      <p id="mensajeError" style="color:red; font-weight:bold;"></p>
+    </section>
+  </main>
+
+  <footer class="section_footer">
+    <div class="footer_logos">
+      <img src="imagenes/xkjo5vo1n6m6mmipu0i5.avif" alt="Logo UTNAY">
+    </div>
+    <div class="footer_redes">
+      <p><strong>Universidad Tecnológica de Nayarit</strong></p>
+      <p>Proyecto realizado por: Jesús Esteban DSM-41</p>
+    </div>
+  </footer>
+
+  <script src="scrip-colas.js"></script>
+</body>
+</html>

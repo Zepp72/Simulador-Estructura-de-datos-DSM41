@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Simulador de Árboles Binarios</title>
+  <link rel="stylesheet" href="Estilos/pilas.css">
+  <link rel="stylesheet" href="Estilos/arboles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <header>
+    <div class="header">
+      <div>
+        <img class="logo" src="imagenes/xkjo5vo1n6m6mmipu0i5.avif" alt="Logo UTNAY">
+        <h3 class="h1">Simulador de Árboles</h3>
+      </div>
+
+      <nav class="nav ul">
+        <ul>
+          <li><a href="conceptos.html">Teoría</a></li>
+          <li><a href="index.html">Pilas</a></li>
+          <li><a href="colas.html">Colas</a></li>
+          <li><a href="listas.html">Listas</a></li>
+          <li><a href="arboles.html" class="pag-activa">Árboles</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1 class="titulo">Árbol Binario de Búsqueda (BST)</h1>
+      <p class="parafos">
+        Estructura jerárquica donde cada nodo tiene máximo dos hijos. 
+        En un BST, los valores <strong>menores</strong> van a la izquierda y los <strong>mayores</strong> a la derecha.
+      </p>
+      <hr>
+    </section>
+
+    <section class="panel">
+      <input type="number" id="valor" placeholder="Número (0-999)...">
+      
+      <div class="botones">
+        <button onclick="agregarNodo()">Insertar Nodo</button>
+        <button onclick="buscarNodo()" style="background-color: #17a2b8;">Buscar Valor</button>
+        <button onclick="limpiarArbol()" style="background-color: #d9534f;">Purgar (Limpiar)</button>
+      </div>
+      <div class="botones" style="margin-top: 10px;">
+         <button onclick="generarAleatorio()" style="background-color: #6c757d;">Generar Aleatorio</button>
+      </div>
+    </section>
+
+    <section class="visual">
+      <h2 class="h3">Visualización del Árbol:</h2>
+      
+      <div id="tree-container">
+        </div>
+
+      <p id="mensajeError" style="color:red; font-weight:bold; min-height: 24px; margin-top:10px;"></p>
+    </section>
+  </main>
+
+  <footer class="section_footer">
+    <div class="footer_logos">
+      <img src="imagenes/xkjo5vo1n6m6mmipu0i5.avif" alt="Logo UTNAY">
+    </div>
+    <div class="footer_redes">
+      <p><strong>Universidad Tecnológica de Nayarit</strong></p>
+      <p>Proyecto realizado por: Jesús Esteban DSM-41</p>
+    </div>
+  </footer>
+
+  <script src="script-arboles.js"></script>
+</body>
+</html>

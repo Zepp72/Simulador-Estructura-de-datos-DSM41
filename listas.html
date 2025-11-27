@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Simulador de Listas Enlazadas</title>
+  <link rel="stylesheet" href="Estilos/pilas.css">
+  <link rel="stylesheet" href="Estilos/listas.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <header>
+    <div class="header">
+      <div>
+        <img class="logo" src="imagenes/xkjo5vo1n6m6mmipu0i5.avif" alt="Logo UTNAY">
+        <h3 class="h1">Simulador Interactivo de Listas</h3>
+      </div>
+
+      <nav class="nav ul">
+        <ul>
+          <li><a href="conceptos.html">Teoría</a></li>  
+          <li><a href="index.html">Pilas</a></li>
+          <li><a href="colas.html">Colas</a></li>
+          <li><a href="listas.html" class="pag-activa">Listas</a></li>
+          <li><a href="arboles.html" >Árboles</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1 class="titulo">Lista Enlazada Simple</h1>
+      <p class="parafos">
+        Los elementos no están contiguos en memoria. Cada <strong>Nodo</strong> contiene el dato y un 
+        <strong>Puntero (Next)</strong> que indica dónde está el siguiente elemento.
+      </p>
+      <hr>
+    </section>
+
+    <section class="panel">
+      <input type="text" id="valor" placeholder="Valor...">
+      
+      <div class="botones">
+        <button onclick="addHead()">Agregar al Inicio</button>
+        <button onclick="addTail()">Agregar al Final</button>
+        <button onclick="eliminarValor()" style="background-color: #d9534f;">Eliminar Valor</button>
+        <button onclick="buscarValor()" style="background-color: #17a2b8;">Buscar</button>
+      </div>
+      <div class="botones" style="margin-top: 10px;">
+         <button onclick="limpiarLista()" style="background-color: #6c757d; width: 200px;">Limpiar Todo</button>
+      </div>
+    </section>
+
+    <section class="visual">
+      <h2 class="h3">Visualización de Nodos:</h2>
+      
+      <div id="listaVisual">
+        <div class="nodo-null">NULL</div>
+      </div>
+
+      <p id="contador">Nodos actuales: 0</p>
+      <p id="mensajeError" style="color:red; font-weight:bold; min-height: 24px;"></p>
+    </section>
+  </main>
+
+  <footer class="section_footer">
+    <div class="footer_logos">
+      <img src="imagenes/xkjo5vo1n6m6mmipu0i5.avif" alt="Logo UTNAY">
+    </div>
+    <div class="footer_redes">
+      <p><strong>Universidad Tecnológica de Nayarit</strong></p>
+      <p>Proyecto realizado por: Jesús Esteban DSM-41</p>
+    </div>
+  </footer>
+
+  <script src="script-listas.js"></script>
+</body>
+</html>

@@ -1,0 +1,80 @@
+/* Contenedor principal del árbol */
+#tree-container {
+  position: relative; /* Necesario para posicionar hijos absolute */
+  width: 95%;
+  max-width: 900px;
+  min-height: 450px; /* Más altura para las ramas */
+  margin: 30px auto;
+  border: 4px solid #1a4b8b;
+  border-radius: 15px;
+  background: linear-gradient(180deg, #f8fbff 0%, #e5f0ff 100%);
+  box-shadow: 0 0 15px rgba(26, 75, 139, 0.3);
+  overflow: hidden; /* Evita que ramas gigantes rompan el diseño */
+}
+
+/* Estilo del Nodo (Círculo) */
+.tree-node {
+  position: absolute;
+  width: 45px;
+  height: 45px;
+  background: linear-gradient(135deg, #007bff, #0056b3); /* Tu azul institucional */
+  color: white;
+  border-radius: 50%; /* Círculo perfecto */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 14px;
+  border: 2px solid #fff;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+  z-index: 2; /* Encima de las líneas */
+  transition: all 0.4s ease;
+}
+
+/* Efecto al pasar el mouse */
+.tree-node:hover {
+  transform: scale(1.1);
+  background: #004a9f;
+  cursor: pointer;
+}
+
+/* Las líneas conectoras (SVG) */
+.tree-lines-svg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1; /* Detrás de los nodos */
+  pointer-events: none; /* Click traspasa al fondo */
+}
+
+/* Estilo de la línea en SVG */
+line {
+  stroke: #1a4b8b; /* Color de las ramas */
+  stroke-width: 2px;
+  transition: stroke 0.3s;
+}
+
+/* Animaciones */
+@keyframes popIn {
+  0% { transform: scale(0); }
+  80% { transform: scale(1.2); }
+  100% { transform: scale(1); }
+}
+
+.animar-entrada {
+  animation: popIn 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+@keyframes glowFound {
+  0% { box-shadow: 0 0 5px #28a745; background: #28a745; }
+  50% { box-shadow: 0 0 20px #28a745; transform: scale(1.2); }
+  100% { box-shadow: 0 0 5px #28a745; background: #28a745; }
+}
+
+.encontrado {
+  animation: glowFound 1.5s ease-in-out forwards; /* Se queda verde */
+  background-color: #28a745 !important;
+  border-color: #1e7e34 !important;
+}

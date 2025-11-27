@@ -1,0 +1,128 @@
+/* Layout de Grid para las tarjetas */
+.grid-conceptos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); /* Adaptable a móviles */
+  gap: 30px;
+  margin: 40px 0;
+}
+
+/* Estilo de cada Tarjeta */
+.card {
+  background: white;
+  border-radius: 15px;
+  padding: 25px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  border-top: 5px solid #1a4b8b; /* Borde superior azul institucional */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(26, 75, 139, 0.2);
+}
+
+.card h2 {
+  color: #004a9f;
+  margin-bottom: 10px;
+  font-size: 22px;
+}
+
+/* Badge (Etiqueta pequeña: LIFO, FIFO...) */
+.badge {
+  background-color: #ffcc00;
+  color: #000;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+  align-self: flex-start;
+  margin-bottom: 15px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.card p {
+  font-size: 15px;
+  color: #555;
+  margin-bottom: 15px;
+  line-height: 1.5;
+}
+
+/* Lista dentro de la tarjeta */
+.lista-caracteristicas {
+  list-style: none;
+  padding: 0;
+  margin-top: auto; /* Empuja la lista hacia abajo si sobra espacio */
+}
+
+.lista-caracteristicas li {
+  margin-bottom: 8px;
+  font-size: 14px;
+  padding-left: 20px;
+  position: relative;
+  color: #333;
+}
+
+.lista-caracteristicas li::before {
+  content: "•";
+  color: #1a4b8b;
+  font-weight: bold;
+  font-size: 20px;
+  position: absolute;
+  left: 0;
+  top: -2px;
+}
+
+/* --- TABLA COMPARATIVA --- */
+.seccion-tabla {
+  background-color: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  margin-top: 50px;
+}
+
+.tabla-container {
+  overflow-x: auto; /* Scroll en móviles */
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+thead {
+  background: linear-gradient(90deg, #133a54, #073d6d);
+  color: white;
+}
+
+th, td {
+  padding: 15px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+th {
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 14px;
+  letter-spacing: 0.5px;
+}
+
+tr:hover {
+  background-color: #f8fbff;
+}
+
+td strong {
+  color: #1a4b8b;
+}
+
+.nota-pie {
+  font-size: 12px;
+  color: #777;
+  margin-top: 10px;
+  font-style: italic;
+}

@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Conceptos de Estructuras de Datos</title>
+  <link rel="stylesheet" href="Estilos/pilas.css">
+  <link rel="stylesheet" href="Estilos/conceptos.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <header>
+    <div class="header">
+      <div>
+        <img class="logo" src="imagenes/xkjo5vo1n6m6mmipu0i5.avif" alt="Logo UTNAY">
+        <h3 class="h1">Conceptos Teóricos</h3>
+      </div>
+
+      <nav class="nav ul">
+        <ul>
+          <li><a href="conceptos.html" class="pag-activa">Teoría</a></li>
+          <li><a href="index.html">Pilas</a></li>
+          <li><a href="colas.html">Colas</a></li>
+          <li><a href="listas.html">Listas</a></li>
+          <li><a href="arboles.html">Árboles</a></li>
+          
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1 class="titulo">Fundamentos de Estructuras de Datos</h1>
+      <p class="parafos">
+        Comprender cómo se organizan y manipulan los datos es esencial para el desarrollo de software eficiente.
+        A continuación, se detallan las características principales de las estructuras estudiadas.
+      </p>
+      <hr>
+    </section>
+
+    <section class="grid-conceptos">
+      
+      <article class="card">
+        <div class="icon-header"></div>
+        <h2>Pilas (Stacks)</h2>
+        <span class="badge">LIFO</span>
+        <p>
+          Una estructura lineal basada en el principio <strong>"Last In, First Out"</strong> (El último en entrar es el primero en salir).
+        </p>
+        <ul class="lista-caracteristicas">
+          <li><strong>Push:</strong> Insertar elemento en el tope.</li>
+          <li><strong>Pop:</strong> Eliminar el elemento del tope.</li>
+          <li><strong>Uso común:</strong> Llamadas a funciones (recursividad), deshacer (undo) en editores de texto.</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <div class="icon-header"></div>
+        <h2>Colas (Queues)</h2>
+        <span class="badge">FIFO</span>
+        <p>
+          Una estructura lineal basada en el principio <strong>"First In, First Out"</strong> (El primero en entrar es el primero en salir).
+        </p>
+        <ul class="lista-caracteristicas">
+          <li><strong>Enqueue:</strong> Insertar al final.</li>
+          <li><strong>Dequeue:</strong> Eliminar del frente.</li>
+          <li><strong>Uso común:</strong> Colas de impresión, gestión de procesos en sistemas operativos.</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <div class="icon-header"></div>
+        <h2>Listas Enlazadas</h2>
+        <span class="badge">Dinámica</span>
+        <p>
+          Colección de nodos donde cada elemento contiene un valor y una referencia (puntero) al siguiente.
+        </p>
+        <ul class="lista-caracteristicas">
+          <li>No requieren memoria contigua.</li>
+          <li>Inserción y eliminación eficiente si se conoce la posición.</li>
+          <li><strong>Acceso:</strong> Secuencial (no se puede saltar al índice 5 directamente sin recorrer los anteriores).</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <div class="icon-header"></div>
+        <h2>Árboles (Trees)</h2>
+        <span class="badge">Jerárquica</span>
+        <p>
+          Estructura no lineal formada por nodos conectados. Comienza con una Raíz y se ramifica hacia los Hijos.
+        </p>
+        <ul class="lista-caracteristicas">
+          <li><strong>BST (Binario de Búsqueda):</strong> Menores a la izquierda, mayores a la derecha.</li>
+          <li><strong>Hoja:</strong> Nodo sin hijos.</li>
+          <li><strong>Uso común:</strong> Sistemas de archivos, bases de datos, autocompletado.</li>
+        </ul>
+      </article>
+
+    </section>
+
+    <section class="seccion-tabla">
+      <h2 class="h3">Cuadro Comparativo Rápido</h2>
+      <div class="tabla-container">
+        <table>
+          <thead>
+            <tr>
+              <th>Estructura</th>
+              <th>Orden</th>
+              <th>Acceso</th>
+              <th>Complejidad (Buscar)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Pila</strong></td>
+              <td>LIFO</td>
+              <td>Solo al Tope</td>
+              <td>O(n)</td>
+            </tr>
+            <tr>
+              <td><strong>Cola</strong></td>
+              <td>FIFO</td>
+              <td>Frente / Final</td>
+              <td>O(n)</td>
+            </tr>
+            <tr>
+              <td><strong>Lista</strong></td>
+              <td>Secuencial</td>
+              <td>Secuencial</td>
+              <td>O(n)</td>
+            </tr>
+            <tr>
+              <td><strong>Árbol BST</strong></td>
+              <td>Ordenado</td>
+              <td>Jerárquico</td>
+              <td>O(log n) *</td>
+            </tr>
+          </tbody>
+        </table>
+        <p class="nota-pie">* En un árbol balanceado.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="section_footer">
+    <div class="footer_logos">
+      <img src="imagenes/xkjo5vo1n6m6mmipu0i5.avif" alt="Logo UTNAY">
+    </div>
+    <div class="footer_redes">
+      <p><strong>Universidad Tecnológica de Nayarit</strong></p>
+      <p>Proyecto realizado por: Jesús Esteban DSM-41</p>
+    </div>
+  </footer>
+
+</body>
+</html>

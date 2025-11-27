@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Simulador de Pilas</title>
+  <link rel="stylesheet" href="Estilos/pilas.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!--header-->
+  <header>
+    <div class="header">
+      <div>
+        <img class="logo" src="imagenes/xkjo5vo1n6m6mmipu0i5.avif" alt="Logo UTNAY">
+        <h3 class="h1">Simulador Interactivo de Pilas</h3>
+      </div>
+
+      <nav class="nav ul">
+        <ul>
+          <li><a href="conceptos.html">Teoría</a></li>
+          <li><a href="index.html" class="pag-activa">Pilas</a></li>
+          <li><a href="colas.html" >Colas</a></li>
+          <li><a href="listas.html" >Listas</a></li>
+          <li><a href="arboles.html" >Árboles</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1 class="titulo">Simulación de una Pila (Stack)</h1>
+      <p class="parafos">
+        En esta simulación podrás observar cómo funciona una <strong>Pila</strong>, una estructura de datos LIFO 
+        (último en entrar, primero en salir). Puedes agregar, eliminar o visualizar el elemento en el tope.
+      </p>
+      <hr>
+    </section>
+
+    <section class="panel">
+      <input type="text" id="valor" placeholder="Ingresa un valor...">
+      <div class="botones">
+        <button onclick="pushElemento()">Push (Agregar)</button>
+        <button onclick="popElemento()">Pop (Eliminar)</button>
+        <button onclick="peekElemento()">Peek (Ver Tope)</button>
+      </div>
+    </section>
+
+    <section class="visual">
+      <h2 class="h3">Visualización de la Pila:</h2>
+      <div id="pilaVisual"></div>
+      <p id="contador">Elementos actuales: 0</p>
+      <p id="mensajeError" style="color:red; font-weight:bold;"></p>
+    </section>
+  </main>
+
+  <!--footer-->
+  <footer class="section_footer">
+    <div class="footer_logos">
+      <img src="imagenes/xkjo5vo1n6m6mmipu0i5.avif" alt="Logo UTNAY">
+    </div>
+    <div class="footer_redes">
+      <p><strong>Universidad Tecnológica de Nayarit</strong></p>
+      <p>Proyecto realizado por: Jesús Esteban DSM-41</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
